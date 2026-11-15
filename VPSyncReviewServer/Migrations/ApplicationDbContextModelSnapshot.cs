@@ -40,6 +40,9 @@ namespace VPSyncReviewServer.Migrations
                     b.Property<int>("Frame")
                         .HasColumnType("int");
 
+                    b.Property<string>("ScreenshotFileName")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("ShotName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");

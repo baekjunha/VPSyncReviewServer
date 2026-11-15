@@ -11,5 +11,9 @@
         public DateTime CreatedAt { get; set; }
 
         public int Frame { get; set; }
+
+        public string? ScreenshotFileName { get; set; }
+
+       
     }
 }
