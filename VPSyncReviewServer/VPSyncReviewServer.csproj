@@ -1,11 +1,20 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
+    <!-- 이 서버가 대상으로 하는 .NET 버전입니다. -->
     <TargetFramework>net8.0</TargetFramework>
+    <!-- null 가능성을 컴파일러가 검사합니다. 예: string? ScreenshotFileName. -->
     <Nullable>enable</Nullable>
+    <!-- System·LINQ 등 자주 쓰는 네임스페이스를 SDK가 자동으로 포함합니다. -->
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <!--
+    EF Core: C# 객체와 DB 테이블을 연결하는 ORM입니다.
+    SqlServer: SQL Server 공급자. Design/Tools: 마이그레이션 등 개발 도구용 기능입니다.
+    PrivateAssets=all은 개발 도구 의존성이 다른 프로젝트로 전파되는 범위를 제한합니다.
+    Swashbuckle은 Swagger 도구 패키지이며, 실제 UI 제공 여부는 Program.cs의 등록 코드로 결정합니다.
+  -->
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.3" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.3">
